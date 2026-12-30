@@ -1,7 +1,7 @@
 class CodexSwap < Formula
   desc "Run Codex under different accounts with shared conversation history"
   homepage "https://github.com/maddada/codex-swap"
-  version "0.3.8"
+  version "0.3.9"
   license "MIT"
 
   # CDXC:Release 2026-09-06 DECISION:
@@ -11,24 +11,24 @@ class CodexSwap < Formula
 
     on_arm do
       url "https://github.com/maddada/codex-swap/releases/download/v#{version}/codex-swap-#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "115dd69d93f70efe5fc0aa44c383468c9a4e4832766a456dfb81cbd27522eb3d"
+      sha256 "5074ff37291ffb907c4028f7a8877e311d8ab22ea316d4b4113fd6b812f60b5a"
     end
 
     on_intel do
       url "https://github.com/maddada/codex-swap/releases/download/v#{version}/codex-swap-#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "436be09275a2e6170bb04d37f07144d36a8e0ee43c1fb9bef81ad0c8b870f01b"
+      sha256 "91ca361d40e76c03bfca821dfe6cd1ce29fb7fecf09316d1d3cc71be27044bec"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/maddada/codex-swap/releases/download/v#{version}/codex-swap-#{version}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "f0edcb9fd9a8a7c400526751d97be2f498c533c75203f977434c75461e76b47c"
+      sha256 "d6fa5cfe96ce1fc0d0056dd10c936d960d4e324e4b444304676499c8f9d2e54f"
     end
 
     on_intel do
       url "https://github.com/maddada/codex-swap/releases/download/v#{version}/codex-swap-#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "3aed72d4fe2c7d72f06251a216f9592c15fb6b00d9dbb9b7b636955b107c5d61"
+      sha256 "ffb27d26c1f905d6c85240ba31aa19ed57374865f744f14e5cd7ee02dec604b2"
     end
   end
 
