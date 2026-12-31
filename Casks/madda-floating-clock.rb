@@ -1,6 +1,6 @@
 cask "madda-floating-clock" do
-  version "1.0"
-  sha256 "5adf0421c67d3d465d15154941378c2f7c9b1f6845fac066c2462b03c27f220d"
+  version "1.1"
+  sha256 "b043d3b040d4d94c02c511c6ceda55e5df3d5ad497a01807468a3af35f2b91f3"
 
   url "https://github.com/maddada/MaddaFloatingClock/releases/download/v#{version}/MaddaFloatingClock.zip"
   name "Madda Floating Clock"
